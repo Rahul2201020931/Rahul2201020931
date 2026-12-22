@@ -6,3 +6,4 @@ One problem a day, following the Striver A2Z sheet pattern order.
 | --- | ---- | ------- | ------- | -------- |
 | 001 | 2026-12-20 | Koko Eating Bananas | Binary search on answer | [day-001-koko-eating-bananas.md](day-001-koko-eating-bananas.md) |
 | 002 | 2026-12-21 | Capacity To Ship Packages Within D Days | Binary search on answer | [day-002-capacity-to-ship-packages.md](day-002-capacity-to-ship-packages.md) |
+| 003 | 2026-12-22 | Minimum Number of Days to Make m Bouquets | Binary search on answer | [day-003-minimum-days-to-make-bouquets.md](day-003-minimum-days-to-make-bouquets.md) |
