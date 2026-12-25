@@ -8,3 +8,4 @@ One problem a day, following the Striver A2Z sheet pattern order.
 | 002 | 2026-12-21 | Capacity To Ship Packages Within D Days | Binary search on answer | [day-002-capacity-to-ship-packages.md](day-002-capacity-to-ship-packages.md) |
 | 003 | 2026-12-22 | Minimum Number of Days to Make m Bouquets | Binary search on answer | [day-003-minimum-days-to-make-bouquets.md](day-003-minimum-days-to-make-bouquets.md) |
 | 004 | 2026-12-23 | Find the Smallest Divisor Given a Threshold | Binary search on answer | [day-004-smallest-divisor.md](day-004-smallest-divisor.md) |
+| 005 | 2026-12-25 | Aggressive Cows | Binary search on answer | [day-005-aggressive-cows.md](day-005-aggressive-cows.md) |
