@@ -10,3 +10,4 @@ One problem a day, following the Striver A2Z sheet pattern order.
 | 004 | 2026-12-23 | Find the Smallest Divisor Given a Threshold | Binary search on answer | [day-004-smallest-divisor.md](day-004-smallest-divisor.md) |
 | 005 | 2026-12-25 | Aggressive Cows | Binary search on answer | [day-005-aggressive-cows.md](day-005-aggressive-cows.md) |
 | 006 | 2026-12-26 | Allocate Books | Binary search on answer | [day-006-allocate-books.md](day-006-allocate-books.md) |
+| 007 | 2026-12-27 | Split Array Largest Sum | Binary search on answer | [day-007-split-array-largest-sum.md](day-007-split-array-largest-sum.md) |
