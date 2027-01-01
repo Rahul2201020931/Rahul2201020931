@@ -14,3 +14,4 @@ One problem a day, following the Striver A2Z sheet pattern order.
 | 008 | 2026-12-28 | Minimize Maximum Distance to Gas Station | Binary search on answer | [day-008-minimize-max-distance-to-gas-station.md](day-008-minimize-max-distance-to-gas-station.md) |
 | 009 | 2026-12-30 | Longest Substring Without Repeating Characters | Sliding window | [day-009-longest-substring-without-repeating-characters.md](day-009-longest-substring-without-repeating-characters.md) |
 | 010 | 2026-12-31 | Fruit Into Baskets | Sliding window | [day-010-fruit-into-baskets.md](day-010-fruit-into-baskets.md) |
+| 011 | 2027-01-01 | Longest Repeating Character Replacement | Sliding window | [day-011-longest-repeating-character-replacement.md](day-011-longest-repeating-character-replacement.md) |
